@@ -3,27 +3,27 @@
 class Tether < Formula
   desc "Your dev machine in your pocket: files, terminals, git and previews from your phone"
   homepage "https://tether.ahabyte.com"
-  version "0.11.2"
+  version "0.12.0"
 
   on_macos do
     on_arm do
-      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.11.2/tether_0.11.2_darwin_arm64.tar.gz"
-      sha256 "bc3efd4ce5f909edf45cb2a6d30168dc8d034f464a94d253a2cd0bf48a9eee9d"
+      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.12.0/tether_0.12.0_darwin_arm64.tar.gz"
+      sha256 "c9cb70897a4ebabdcd38220fc25d9352894727ecb9c282287998db3b61978c49"
     end
     on_intel do
-      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.11.2/tether_0.11.2_darwin_amd64.tar.gz"
-      sha256 "d78247255d751d6ce2780e8657663390e4d9dc511305c06e883e5a0303f9d442"
+      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.12.0/tether_0.12.0_darwin_amd64.tar.gz"
+      sha256 "7c22a3c286b2c8517d24a7c9b78e23f8370cdc94610dd1a503b39fbfb08a88cf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.11.2/tether_0.11.2_linux_arm64.tar.gz"
-      sha256 "dfad4ab8773d057228810a2192bfc9409db2db5bdc38fabadb1b593aaf80b1c5"
+      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.12.0/tether_0.12.0_linux_arm64.tar.gz"
+      sha256 "7f0fdd6b0e63759259b654351b386722f7f386d426fe208f9066baf7bb80781d"
     end
     on_intel do
-      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.11.2/tether_0.11.2_linux_amd64.tar.gz"
-      sha256 "0bae13d35b41bf048738c0c03b989d5fed86a2fe426e62faaa24325bb56f0dc5"
+      url "https://gulshanai-tether-releases.s3.ap-south-1.amazonaws.com/v0.12.0/tether_0.12.0_linux_amd64.tar.gz"
+      sha256 "ed2fadbe24e4ef22b6877793566986495bd9bc1455781c355c3450dfddc60ae8"
     end
   end
 
